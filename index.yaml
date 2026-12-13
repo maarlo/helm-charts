@@ -25,6 +25,40 @@ entries:
     version: 0.1.0
   leantime:
   - apiVersion: v2
+    appVersion: 3.18.0
+    created: "2026-12-13T17:34:33.540522661Z"
+    dependencies:
+    - condition: mariadb.enabled
+      name: mariadb
+      repository: oci://registry-1.docker.io/cloudpirates
+      version: 0.16.x
+    - condition: valkey.enabled
+      name: valkey
+      repository: oci://registry-1.docker.io/cloudpirates
+      version: 0.25.x
+    description: Project management for the non-project manager
+    digest: f317964c062b5bf02b57c5b5fd8535ab3df8c2996ac6316e2b0f609ce59d5149
+    home: https://leantime.io/
+    icon: https://raw.githubusercontent.com/Leantime/leantime/master/public/images/icon-192.png
+    keywords:
+    - project-management
+    - task-management
+    - agile
+    - kanban
+    - lean
+    - scrum
+    maintainers:
+    - email: mario.aragones.lozano@gmail.com
+      name: Mario Aragones Lozano
+    name: leantime
+    sources:
+    - https://github.com/maarlo/helm-charts/tree/master/charts/leantime
+    - https://github.com/Leantime/leantime
+    type: application
+    urls:
+    - https://github.com/maarlo/helm-charts/releases/download/leantime-0.2.12/leantime-0.2.12.tgz
+    version: 0.2.12
+  - apiVersion: v2
     appVersion: 3.17.0
     created: "2026-11-23T18:44:51.594975435Z"
     dependencies:
@@ -398,4 +432,4 @@ entries:
     urls:
     - https://github.com/maarlo/helm-charts/releases/download/leantime-0.1.0/leantime-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-23T18:44:51.595031749Z"
+generated: "2026-12-13T17:34:33.540553754Z"
